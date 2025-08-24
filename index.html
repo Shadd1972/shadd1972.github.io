@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Shadd Schutte | Engineering Manager Portfolio" />
+    <title>Shadd Schutte | Engineering Manager</title>
+    <link rel="stylesheet" href="css-bio.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="google-fonts.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container">
+            <h1 class="logo">Shadd Schutte</h1>
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="#about">About Me</a></li>
+                    <li><a href="#skills">Skills & Experience</a></li>
+                    <li><a href="#connect">Connect</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="container">
+            <h2>Engineering Manager | Project Leader | Creator</h2>
+            <p>20+ years of experience in IT, project management, and technical engineering. Passionate about building solutions, leading teams, and creating impactful projects.</p>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="content-section">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>
+                I’m Shadd — 52 years young, with a career spanning nearly two decades in IT and IT project management. Currently, I serve as an Engineering Manager at Liberty Mutual Insurance in the Investment Business Unit.
+            </p>
+            <p>
+                Outside of work, I’m a creative builder — from custom motorcycle and automotive painting to leatherworking, airbrushing, CNC woodworking, 3D printing, and custom watchmaking. Every winter I take on a big personal project, turning ideas into reality.
+            </p>
+            <p>
+                I’m also a traveler, having visited Spain, Ireland, Hawaii, Puerto Rico, USVI, Thailand, Mexico, and 49 U.S. states (Alaska, I’m coming for you!). Proud dog dad to Bella (rescue) and Bear (English Mastiff).
+            </p>
+
+            <div class="media-gallery">
+                <img src="images/Bear and Bella.jpg" alt="Bear and Bella, my dogs" />
+                <img src="images/Custom Bike full side.jpg" alt="Custom painted motorcycle" />
+                <img src="images/Custom Bike saddlebag.jpg" alt="Custom saddlebag airbrush" />
+                <img src="images/Me in Mexico.jpg" alt="In Mexico celebrating 50th" />
+                <img src="images/Me with Dolphins.jpg" alt="Swimming with dolphins" />
+                <video src="images/Dolphin_Ride.MP4" controls></video>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="content-section alt-bg">
+        <div class="container">
+            <h2>Skills & Experience</h2>
+            <p>
+                Over the years, I’ve taken C++, Pascal, and MERN full-stack training, alongside 18 years in agile environments as a Product Owner, Scrum Master, and Analyst for Fortune 100 companies, startups, and government agencies.
+            </p>
+
+            <h3>Qualifications</h3>
+            <ul>
+                <li><strong>PMP Certified</strong> — Project Management Institute</li>
+                <li><strong>MERN</strong> Full Stack Certificate</li>
+                <li><strong>PAL I</strong> — Scrum.org</li>
+            </ul>
+
+            <h3>Highlighted Projects</h3>
+            <ul>
+                <li><strong>WISE Program</strong> — Wyoming Department of Education</li>
+                <li><strong>EdFusion</strong> — Statewide P20 Education data system</li>
+                <li><strong>Claims One</strong> — Liberty Mutual Insurance claims migration</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- CONNECT -->
+    <section id="connect" class="content-section">
+        <div class="container">
+            <h2>Connect with Me</h2>
+            <p><strong>Email:</strong> <a href="mailto:schutte2@msn.com">schutte2@msn.com</a></p>
+            <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/shaddschutte/" target="_blank">Connect on LinkedIn</a></p>
+            <p><strong>GitHub:</strong> <a href="https://github.com/Shadd1972" target="_blank">View My Projects</a></p>
+
+            <h3>Drop Me a Message</h3>
+            <form action="submit" method="post" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="msgtype">Message Type</label>
+                    <select id="msgtype" name="msgtype" required>
+                        <option value="">-- Choose --</option>
+                        <option value="business">Business Enquiry</option>
+                        <option value="personal">Personal Enquiry</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
+                </div>
+
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2025 Shadd Schutte — All Rights Reserved</p>
+    </footer>
+</body>
+</html>
